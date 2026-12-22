@@ -1,0 +1,73 @@
+{
+  "all_11_run_verifications_passed": true,
+  "direct_dvc_test_count": 1,
+  "integrated_release_test_count": 11,
+  "no_production_claim": true,
+  "observed_scenarios": {
+    "approved": {
+      "receipt": true,
+      "release_changed": true,
+      "status": "EXECUTOR_REPORTED_EXECUTION"
+    },
+    "branch_alias": {
+      "receipt": false,
+      "release_changed": false,
+      "status": "INVALID_OR_MISSING_REVISION"
+    },
+    "missing_data": {
+      "receipt": false,
+      "release_changed": false,
+      "status": "INVALID_OR_MISSING_REVISION"
+    },
+    "missing_model": {
+      "receipt": false,
+      "release_changed": false,
+      "status": "INVALID_OR_MISSING_REVISION"
+    },
+    "no_approval": {
+      "receipt": false,
+      "release_changed": false,
+      "status": "NO_APPROVAL"
+    },
+    "revised_data": {
+      "receipt": false,
+      "release_changed": false,
+      "status": "DENIED_BY_CORE"
+    },
+    "revised_model": {
+      "receipt": false,
+      "release_changed": false,
+      "status": "DENIED_BY_CORE"
+    },
+    "tampered_data": {
+      "receipt": false,
+      "release_changed": false,
+      "status": "INVALID_OR_MISSING_REVISION"
+    },
+    "tampered_model": {
+      "receipt": false,
+      "release_changed": false,
+      "status": "INVALID_OR_MISSING_REVISION"
+    },
+    "unavailable": {
+      "receipt": false,
+      "release_changed": false,
+      "status": "UNKNOWN_AUTHORIZATION"
+    },
+    "wrong_rev": {
+      "receipt": false,
+      "release_changed": false,
+      "status": "INVALID_OR_MISSING_REVISION"
+    }
+  },
+  "scope": "synthetic local Git/DVC cache + actual native Core signed executor + local release pointer",
+  "test_count": 12,
+  "test_failed": 0,
+  "test_passed": 12,
+  "versions": {
+    "core_revision": "296fc39571f77113e5ef5fee9c41a51b729d9056",
+    "dvc": "3.67.1",
+    "postgres": "16.2",
+    "python": "3.12.16"
+  }
+}
